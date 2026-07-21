@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Firma especializada en auditoría, impuestos, consultoría y outsourcing."
+    >
+
+    <title>AP Consultores | Auditoría y Consultoría</title>
+
+    <!-- Fuente externa opcional -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Iconos -->
+    <script
+        src="https://kit.fontawesome.com/xxxxxxxxxx.js"
+        crossorigin="anonymous"
+    ></script>
+</head>
+
+<body>
+
+    <!-- Barra superior -->
+    <div class="topbar">
+        <div class="container topbar__content">
+            <span>Atención: lunes a viernes, de 9:00 a 18:00</span>
+
+            <div class="topbar__contact">
+                <a href="tel:+51999999999">+51 999 999 999</a>
+                <a href="mailto:contacto@apconsultores.pe">
+                    contacto@apconsultores.pe
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navegación -->
+    <header class="header" id="inicio">
+        <div class="container header__content">
+
+            <a href="#inicio" class="logo">
+                <span class="logo__symbol">AP</span>
+
+                <span class="logo__text">
+                    <strong>AP Consultores</strong>
+                    <small>Auditoría y negocios</small>
+                </span>
+            </a>
+
+            <button
+                type="button"
+                class="menu-button"
+                id="menuButton"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="navigation" id="navigation">
+                <a href="#nosotros">Nosotros</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#beneficios">Beneficios</a>
+                <a href="#contacto">Contacto</a>
+
+                <a href="#cotizacion" class="button button--small">
+                    Cotizar ahora
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Portada -->
+        <section class="hero">
+            <div class="hero__overlay"></div>
+
+            <div class="container hero__content">
+                <div class="hero__text reveal">
+                    <span class="eyebrow">
+                        Auditores y consultores empresariales
+                    </span>
+
+                    <h1>
+                        Decisiones más seguras para negocios
+                        <span>más rentables</span>
+                    </h1>
+
+                    <p>
+                        Brindamos soluciones profesionales en auditoría,
+                        contabilidad, impuestos, consultoría financiera y
+                        outsourcing para empresas en crecimiento.
+                    </p>
+
+                    <div class="hero__actions">
+                        <a href="#servicios" class="button">
+                            Conocer servicios
+                        </a>
+
+                        <a
+                            href="#contacto"
+                            class="button button--outline"
+                        >
+                            Hablar con un asesor
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero__card reveal">
+                    <p class="hero__card-label">
+                        Solicita una evaluación
+                    </p>
+
+                    <h2>Cuéntanos qué necesita tu empresa</h2>
+
+                    <form id="quickForm">
+                        <div class="form-group">
+                            <label for="quickName">Nombre</label>
+
+                            <input
+                                type="text"
+                                id="quickName"
+                                name="nombre"
+                                placeholder="Nombre completo"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="quickEmail">Correo</label>
+
+                            <input
+                                type="email"
+                                id="quickEmail"
+                                name="correo"
+                                placeholder="nombre@empresa.com"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="quickService">Servicio</label>
+
+                            <select
+                                id="quickService"
+                                name="servicio"
+                                required
+                            >
+                                <option value="">Selecciona una opción</option>
+                                <option>Auditoría</option>
+                                <option>Impuestos y legal</option>
+                                <option>Consultoría</option>
+                                <option>Outsourcing contable</option>
+                            </select>
+                        </div>
+
+                        <button
+                            type="submit"
+                            class="button button--full"
+                        >
+                            Solicitar contacto
+                        </button>
+
+                        <p class="form-message" id="quickFormMessage"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Presentación -->
+        <section class="section" id="nosotros">
+            <div class="container two-columns">
+                <div class="image-panel reveal">
+                    <img
+                        src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
+                        alt="Profesionales revisando información financiera"
+                    >
+
+                    <div class="experience-card">
+                        <strong>15+</strong>
+                        <span>Años de experiencia</span>
+                    </div>
+                </div>
+
+                <div class="section-copy reveal">
+                    <span class="eyebrow">Quiénes somos</span>
+
+                    <h2>
+                        Acompañamos el crecimiento de tu organización
+                    </h2>
+
+                    <p>
+                        Somos una firma multidisciplinaria orientada a
+                        fortalecer los procesos financieros, contables,
+                        tributarios y operativos de nuestros clientes.
+                    </p>
+
+                    <p>
+                        Nuestro trabajo combina experiencia profesional,
+                        análisis de datos y conocimiento del negocio para
+                        ofrecer recomendaciones claras y aplicables.
+                    </p>
+
+                    <div class="check-list">
+                        <div>
+                            <span>✓</span>
+                            Atención personalizada
+                        </div>
+
+                        <div>
+                            <span>✓</span>
+                            Profesionales especializados
+                        </div>
+
+                        <div>
+                            <span>✓</span>
+                            Confidencialidad de la información
+                        </div>
+
+                        <div>
+                            <span>✓</span>
+                            Soluciones adaptadas al negocio
+                        </div>
+                    </div>
+
+                    <a href="#contacto" class="text-link">
+                        Conoce más sobre nuestra firma →
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Servicios -->
+        <section class="section section--gray" id="servicios">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">Nuestros servicios</span>
+
+                    <h2>¿Cómo podemos ayudar a tu empresa?</h2>
+
+                    <p>
+                        Soluciones profesionales para mejorar el control,
+                        cumplimiento y desempeño de tu organización.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+
+                    <article class="service-card reveal">
+                        <div class="service-card__number">01</div>
+
+                        <div class="service-card__icon">📊</div>
+
+                        <h3>Auditoría</h3>
+
+                        <p>
+                            Evaluación independiente de estados financieros,
+                            procesos, controles internos y cumplimiento.
+                        </p>
+
+                        <ul>
+                            <li>Auditoría financiera</li>
+                            <li>Auditoría operativa</li>
+                            <li>Revisión de controles</li>
+                        </ul>
+
+                        <a href="#contacto">Solicitar información →</a>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-card__number">02</div>
+
+                        <div class="service-card__icon">⚖️</div>
+
+                        <h3>Impuestos y legal</h3>
+
+                        <p>
+                            Asesoría tributaria para reducir contingencias
+                            y cumplir correctamente las obligaciones legales.
+                        </p>
+
+                        <ul>
+                            <li>Planeamiento tributario</li>
+                            <li>Fiscalizaciones</li>
+                            <li>Precios de transferencia</li>
+                        </ul>
+
+                        <a href="#contacto">Solicitar información →</a>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-card__number">03</div>
+
+                        <div class="service-card__icon">💼</div>
+
+                        <h3>Consultoría</h3>
+
+                        <p>
+                            Análisis y acompañamiento para tomar mejores
+                            decisiones financieras y estratégicas.
+                        </p>
+
+                        <ul>
+                            <li>Planeamiento estratégico</li>
+                            <li>Valorización de empresas</li>
+                            <li>Optimización de procesos</li>
+                        </ul>
+
+                        <a href="#contacto">Solicitar información →</a>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-card__number">04</div>
+
+                        <div class="service-card__icon">🧾</div>
+
+                        <h3>Outsourcing</h3>
+
+                        <p>
+                            Administración de procesos contables y
+                            administrativos mediante personal especializado.
+                        </p>
+
+                        <ul>
+                            <li>Contabilidad externa</li>
+                            <li>Planillas</li>
+                            <li>Tesorería y reportes</li>
+                        </ul>
+
+                        <a href="#contacto">Solicitar información →</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Indicadores -->
+        <section class="statistics">
+            <div class="container statistics__grid">
+                <div class="statistic reveal">
+                    <strong data-target="15">0</strong>
+                    <span>Años de experiencia</span>
+                </div>
+
+                <div class="statistic reveal">
+                    <strong data-target="120">0</strong>
+                    <span>Proyectos realizados</span>
+                </div>
+
+                <div class="statistic reveal">
+                    <strong data-target="75">0</strong>
+                    <span>Clientes atendidos</span>
+                </div>
+
+                <div class="statistic reveal">
+                    <strong data-target="98">0</strong>
+                    <span>% de satisfacción</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Beneficios -->
+        <section class="section" id="beneficios">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">Nuestro enfoque</span>
+                    <h2>Resultados que generan confianza</h2>
+                </div>
+
+                <div class="benefits-grid">
+                    <article class="benefit reveal">
+                        <span>01</span>
+                        <h3>Menos riesgos</h3>
+
+                        <p>
+                            Identificamos contingencias financieras,
+                            tributarias y operativas antes de que se
+                            conviertan en problemas.
+                        </p>
+                    </article>
+
+                    <article class="benefit reveal">
+                        <span>02</span>
+                        <h3>Mejores decisiones</h3>
+
+                        <p>
+                            Convertimos información compleja en conclusiones
+                            comprensibles para la dirección.
+                        </p>
+                    </article>
+
+                    <article class="benefit reveal">
+                        <span>03</span>
+                        <h3>Procesos eficientes</h3>
+
+                        <p>
+                            Encontramos oportunidades para reducir tiempos,
+                            errores y actividades manuales.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cotización -->
+        <section class="quote-section" id="cotizacion">
+            <div class="container quote-section__content reveal">
+                <div>
+                    <span class="eyebrow eyebrow--light">
+                        Atención personalizada
+                    </span>
+
+                    <h2>¿Necesitas asesoría para tu empresa?</h2>
+
+                    <p>
+                        Envíanos una consulta y uno de nuestros especialistas
+                        se comunicará contigo.
+                    </p>
+                </div>
+
+                <a href="#contacto" class="button button--light">
+                    Solicitar cotización
+                </a>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section class="section section--gray" id="contacto">
+            <div class="container contact-grid">
+
+                <div class="contact-information reveal">
+                    <span class="eyebrow">Contáctanos</span>
+
+                    <h2>Conversemos sobre tu empresa</h2>
+
+                    <p>
+                        Completa el formulario para recibir información
+                        sobre nuestros servicios.
+                    </p>
+
+                    <div class="contact-item">
+                        <strong>Teléfono</strong>
+                        <a href="tel:+51999999999">
+                            +51 999 999 999
+                        </a>
+                    </div>
+
+                    <div class="contact-item">
+                        <strong>Correo electrónico</strong>
+                        <a href="mailto:contacto@apconsultores.pe">
+                            contacto@apconsultores.pe
+                        </a>
+                    </div>
+
+                    <div class="contact-item">
+                        <strong>Dirección</strong>
+                        <span>Av. Empresarial 123, Lima, Perú</span>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="nombre"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="company">Empresa</label>
+
+                            <input
+                                type="text"
+                                id="company"
+                                name="empresa"
+                            >
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Correo</label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="correo"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="telefono"
+                            >
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+
+                        <textarea
+                            id="message"
+                            name="mensaje"
+                            rows="6"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="button">
+                        Enviar consulta
+                    </button>
+
+                    <p class="form-message" id="contactFormMessage"></p>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="container footer__grid">
+
+            <div>
+                <a href="#inicio" class="logo logo--footer">
+                    <span class="logo__symbol">AP</span>
+
+                    <span class="logo__text">
+                        <strong>AP Consultores</strong>
+                        <small>Auditoría y negocios</small>
+                    </span>
+                </a>
+
+                <p>
+                    Servicios profesionales de auditoría, impuestos,
+                    consultoría y outsourcing para empresas.
+                </p>
+            </div>
+
+            <div>
+                <h3>Servicios</h3>
+                <a href="#servicios">Auditoría</a>
+                <a href="#servicios">Impuestos</a>
+                <a href="#servicios">Consultoría</a>
+                <a href="#servicios">Outsourcing</a>
+            </div>
+
+            <div>
+                <h3>Empresa</h3>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#beneficios">Beneficios</a>
+                <a href="#contacto">Contacto</a>
+                <a href="#">Política de privacidad</a>
+            </div>
+
+            <div>
+                <h3>Contacto</h3>
+                <span>+51 999 999 999</span>
+                <span>contacto@apconsultores.pe</span>
+                <span>Lima, Perú</span>
+            </div>
+
+        </div>
+
+        <div class="container footer__bottom">
+            <span>
+                © <span id="currentYear"></span> AP Consultores.
+                Todos los derechos reservados.
+            </span>
+        </div>
+    </footer>
+
+    <!-- Botón flotante -->
+    <a
+        href="https://wa.me/51999999999"
+        class="whatsapp"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contactar por WhatsApp"
+    >
+        W
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
